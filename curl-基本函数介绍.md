@@ -1,3 +1,5 @@
+## [curlAPI文档](https://curl.se/libcurl/c/)
+
 ### curl-基本函数介绍
 1) `curl_global_init();`这个函数是进行curl库的初始化,这个函数与curl_global_cleanup配套使用，当调用了一次后，在没有调用curl_global_cleanup之前不要再次调用。
 
