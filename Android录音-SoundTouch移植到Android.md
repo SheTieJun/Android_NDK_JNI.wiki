@@ -93,7 +93,7 @@ target_link_libraries( # Specifies the target library.
         #define SOUNDTOUCH_INTEGER_SAMPLES     1    //< 16bit integer samples
 //        #define SOUNDTOUCH_FLOAT_SAMPLES       1    //< 32bit float samples
 ```
- ### 3. 代码编写
+ ### 3. 实时处理音频流代码编写
 这里我们只讲主要需要添加实时处理的2个方法的实现,`putSamples` 和`receiveSamples`，
 
 其实都是可以看demo，`main.cpp`大部分功能已经有了，支持可以创建多个`soundTouch`的操作好骚啊，说真的我只看的懂C/C++，但是懂得很少，这个操作是真的6。
