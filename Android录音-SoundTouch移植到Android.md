@@ -1,5 +1,3 @@
-# Android录音-SoundTouch移植到Android
- 
 ## 一、SoundTouch介绍
 - SoundTouch是一个音频处理库
 - SoundTouch的主要功能是通过改变音速、音调使用功能变音。 
