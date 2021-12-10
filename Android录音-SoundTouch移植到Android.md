@@ -35,13 +35,6 @@
             version '3.10.2'
         }
     }
-    //配置需要打包文件so
-    sourceSets {
-        main {
-            jniLibs.srcDirs = ['libs']
-            jni.srcDirs=['src/main/cpp']
-        }
-    }
 }
 
 ```
